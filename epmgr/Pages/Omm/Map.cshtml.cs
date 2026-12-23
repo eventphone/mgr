@@ -66,6 +66,7 @@ namespace epmgr.Pages.Omm
                 Type = x.HwType?.ToString(),
                 Mac = x.EthAddr,
                 Ip = x.IpAddr,
+                Cluster = x.Cluster,
                 Level = x.Hierarchy2,
                 IsPositioned = x.Y.GetValueOrDefault() != 0 || x.X.GetValueOrDefault() != 0
             }).ToArray();
