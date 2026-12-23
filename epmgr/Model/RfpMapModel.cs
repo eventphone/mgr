@@ -20,6 +20,8 @@
 
         public string Type { get; set; }
 
+        public int? Cluster { get; set; }
+
         public string Level { get; set; }
 
         public bool IsPositioned { get; set; }

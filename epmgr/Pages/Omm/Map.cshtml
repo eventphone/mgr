@@ -505,6 +505,8 @@
             content.querySelector('#rfp-state').innerText = rfp.State;
             content.querySelector('#rfp-mac').innerText = rfp.Mac;
             content.querySelector('#rfp-ip').innerText = rfp.Ip;
+            content.querySelector('#rfp-cluster').innerText = rfp.Cluster != null ? rfp.Cluster : '';
+            content.querySelector('#rfp-edit').href = '@Url.Page("/Omm/RFPs/Index", new { id = "rfpidplaceholder" })'.replace('rfpidplaceholder', rfp.Id);
             popup.setContent(content);
         }
 
@@ -551,7 +553,9 @@
             <li>State: <span id="rfp-state"></span></li>
             <li>MAC: <span id="rfp-mac"></span></li>
             <li>IP: <span id="rfp-ip"></span></li>
+            <li>Cluster: <span id="rfp-cluster"></span></li>
         </ul>
+        <a id="rfp-edit" href="#">Edit</a>
     </div>
     <div id="sync-popup">
         <ul class="list-unstyled">
